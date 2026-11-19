@@ -1,7 +1,7 @@
 /*ELECTRICITY BILL*/
 #include <stdio.h>
 
-int main() 
+void main() 
 {
      float units, totalBill=0;
      printf("Enter the units consumed: ");
