@@ -14,6 +14,21 @@ This repository contains C programming solutions for weekly lab experiments. The
 
 * [Week-5](./Week-5) - Decision Making(if-else)
 
+* * [Week-6](./Week-6) - Loops and Number Patterns
+    
+* [Week-7](./Week-7) - Functions and Preprocessor Directives
+
+  
+* [Week-8](./Week-8) - Recursion
+
+  
+* [Week-9](./Week-9) - 1D Arrays
+
+  
+* [Week-10](./Week-10) - 2D Arrays (Matrices) and Bubble Sort
+
+  
+
   ---
 
   ## Index of Experiments
