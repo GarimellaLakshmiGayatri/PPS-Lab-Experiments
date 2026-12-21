@@ -18,11 +18,11 @@ This repository contains C programming solutions for weekly lab experiments. The
 
   ## Index of Experiments
 
-### [Week-1](./Week-01)  
+### [Week-01](./Week-01)  
 
 * **Experiment 1: **[AGEPRINTING.c](./Week-01/AGEPRINTING.c) - Simple C program using 'printf()' and 'scanf()'.
 
-### [Week-2](./Week-02)
+### [Week-02](./Week-02)
 
 * **Experiment 1: **[CEL&FAH.c](./Week-02/CEL&FAH.c) - Program to convert temperature from Fahrenheit to Celsius and vice versa.
   
@@ -30,7 +30,7 @@ This repository contains C programming solutions for weekly lab experiments. The
   
 *  **EXPERIMENT 3: **[SUMAVG.c](./Week-02/SUMAVG.c) - Program to calculate the sum and average of 3 numbers.
 
-### [Week-3](./Week-03)
+### [Week-03](./Week-03)
 
 * **Experiment 1: **[AREA_HERONS.c](./Week-03/AREA_HERONS.c) - Program to calculate area of a triangle using Heron's formula.
 
@@ -40,7 +40,7 @@ This repository contains C programming solutions for weekly lab experiments. The
 
 *   **Experiment 4: **[SQUAREROOT.C](./Week-03/SQUAREROOT.c) - Program to find  the square root of a given number.
 
-### [Week-4](./Week-04)
+### [Week-04](./Week-04)
 
 * **Experiment 1: **[GIVEN_SUMS.c](./Week-04/GIVEN_SUMS.c) - Program to evaluate specific operators and precedence expressions.
 
@@ -48,7 +48,7 @@ This repository contains C programming solutions for weekly lab experiments. The
 
 *  **Experiment 3: **[MAX_3.c](./Week-04/MAX_3.c) - Program to find the maximum of three numbers using the conditional(ternary) operator.
 
-### [Week-5](./Week-05)
+### [Week-05](./Week-05)
 
 * **Experiment 1: **[LEAPYEAR_ORNOT.c](./Week-05/LEAPYEAR_ORNOT.c) - Program to find a given year is leap year or not.
 
@@ -60,7 +60,7 @@ This repository contains C programming solutions for weekly lab experiments. The
   
 * **Experiment 5: **[ELECTRICITY_BILL.c](./Week-05/ELECTRICITY_BILL.c) - Program to calculate household electricity bill based on consumption slabs.
 
-* ### [Week-6](./Week-06)
+* ### [Week-06](./Week-06)
 
 * **Experiment 1:** **[factorial.c](./Week-06/factorial.c)** - Program to find the factorial of a given number using loops.
 
@@ -71,7 +71,7 @@ This repository contains C programming solutions for weekly lab experiments. The
 * **Experiment 4:** **[num_pyr.c](./Week-06/num_pyr.c)** - Program to construct a pyramid of numbers.
 
 
-### [Week-7](./Week-07)
+### [Week-07](./Week-07)
 
 
 * **Experiment 1:** **[NCR_NCR.c](./Week-07/NCR_NCR.c)** - Program to calculate the nCr value using a user-defined function.
@@ -85,7 +85,7 @@ This repository contains C programming solutions for weekly lab experiments. The
 * **Experiment 5:** **[maximini_func.c](./Week-07/maximini_func.c)** - Program to find the maximum and minimum of three numbers using a function with arguments and a return value.
 
 
-### [Week-8](./Week-08)
+### [Week-08](./Week-08)
 
 
 * **Experiment 1:** **[fibo_rec.c](./Week-08/fibo_rec.c)** - Program using a recursive function to generate the Fibonacci series.
@@ -97,7 +97,7 @@ This repository contains C programming solutions for weekly lab experiments. The
 * **Experiment 4:** **[SUMOFSER_RECU.c](./Week-08/SUMOFSER_RECU.c)** - Program using a recursive function to find the sum of a series.
 
 
-### [Week-9](./Week-09)
+### [Week-09](./Week-09)
 
 
 * **Experiment 1:** **[MAXMIN_1DARR.c](./Week-09/MAXMIN_1DARR.c)** - Program to find the minimum and maximum elements of a 1D integer array.
