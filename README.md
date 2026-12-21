@@ -4,25 +4,25 @@ This repository contains C programming solutions for weekly lab experiments. The
 
 ## Repository Structure
 
-* [Week-1](./Week-01) - Basic Input and Output
+* [Week-01](./Week-01) - Basic Input and Output
 
-* [Week-2](./Week-02) - Basic Arithmetic and Interest Calculations
+* [Week-02](./Week-02) - Basic Arithmetic and Interest Calculations
 
-* [Week-3](./Week-03) - Mathematical Formulas and Geometry
+* [Week-03](./Week-03) - Mathematical Formulas and Geometry
 
-* [Week-4](./Week-04) - Expression Evaluation and Conditional Logic
+* [Week-04](./Week-04) - Expression Evaluation and Conditional Logic
 
-* [Week-5](./Week-05) - Decision Making(if-else)
+* [Week-05](./Week-05) - Decision Making(if-else)
 
-* [Week-6](./Week-6) - Loops and Number Patterns
+* [Week-06](./Week-6) - Loops and Number Patterns
     
-* [Week-7](./Week-7) - Functions and Preprocessor Directives
+* [Week-07](./Week-7) - Functions and Preprocessor Directives
 
   
-* [Week-8](./Week-8) - Recursion
+* [Week-08](./Week-8) - Recursion
 
   
-* [Week-9](./Week-9) - 1D Arrays
+* [Week-09](./Week-9) - 1D Arrays
 
   
 * [Week-10](./Week-10) - 2D Arrays (Matrices) and Bubble Sort
