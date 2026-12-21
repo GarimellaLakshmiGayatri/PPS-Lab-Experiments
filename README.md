@@ -27,6 +27,14 @@ This repository contains C programming solutions for weekly lab experiments. The
   
 * [Week-10](./Week-10) - 2D Arrays (Matrices) and Bubble Sort
 
+* [Week-11](./Week-11) - Pointers
+
+* [Week-12](./Week-12) - Strings (Built-in and User-defined Functions)
+
+* [Week-13](./Week-13) - Dynamic Memory Allocation and Command-Line Arguments
+
+* 
+
   
 
   ---
@@ -78,38 +86,98 @@ This repository contains C programming solutions for weekly lab experiments. The
  ### [Week-06](./Week-06)
 
 * **Experiment 1:** **[factorial.c](./Week-06/factorial.c)** - Program to find the factorial of a given number using loops.
+
 * **Experiment 2:** **[prime_ornot.c](./Week-06/prime_ornot.c)** - Program to check whether a given number is prime or not.
+
 * **Experiment 3:** **[palindrome.c](./Week-06/palindrome.c)** - Program to check whether a given number is a palindrome.
+
 * **Experiment 4:** **[num_pyr.c](./Week-06/num_pyr.c)** - Program to construct a pyramid of numbers.
 
 ### [Week-07](./Week-07)
 
+
 * **Experiment 1:** **[NCR_NCR.c](./Week-07/NCR_NCR.c)** - Program to calculate the nCr value using a user-defined function.
+
 * **Experiment 2:** **[fact_usfunc.c](./Week-07/fact_usfunc.c)** - Program to calculate the factorial of a number using a user-defined function.
+
 * **Experiment 3:** **[areac_perirec.c](./Week-07/areac_perirec.c)** - Program using preprocessor directives (`#define`, `#include`, and macros) to calculate the area of a circle and perimeter of a rectangle.
+
 * **Experiment 4:** **[calci_fun.c](./Week-07/calci_fun.c)** - Menu-driven calculator program using user-defined functions for addition, subtraction, multiplication, and division.
+
 * **Experiment 5:** **[maximini_func.c](./Week-07/maximini_func.c)** - Program to find the maximum and minimum of three numbers using a function with arguments and a return value.
 
 ### [Week-08](./Week-08)
 
+
 * **Experiment 1:** **[fibo_rec.c](./Week-08/fibo_rec.c)** - Program using a recursive function to generate the Fibonacci series.
+
 * **Experiment 2:** **[LCM_recu.c](./Week-08/LCM_recu.c)** - Program using a recursive function to find the LCM of two numbers.
+
 * **Experiment 3:** **[fact_recu.c](./Week-08/fact_recu.c)** - Program using a recursive function to find the factorial of a number.
+
 * **Experiment 4:** **[SUMOFSER_RECU.c](./Week-08/SUMOFSER_RECU.c)** - Program using a recursive function to find the sum of a series.
 
 ### [Week-09](./Week-09)
 
+
 * **Experiment 1:** **[MAXMIN_1DARR.c](./Week-09/MAXMIN_1DARR.c)** - Program to find the minimum and maximum elements of a 1D integer array.
+
 * **Experiment 2:** **[LINSEA_1DARR.c](./Week-09/LINSEA_1DARR.c)** - Program to perform linear search on a 1D array.
+
 * **Experiment 3:** **[REV_1DARR.c](./Week-09/REV_1DARR.c)** - Program to reverse the elements of a 1D integer array.
+
 * **Experiment 4:** **[2SCOMP_1DARR.c](./Week-09/2SCOMP_1DARR.c)** - Program to find the 2's complement of a given binary number.
+
 * **Experiment 5:** **[ELIDUP_1DARR (1).c](./Week-09/ELIDUP_1DARR%20(1).c)** - Program to eliminate duplicate elements in an array.
 
 ### [Week-10](./Week-10)
 
+
 * **Experiment 1:** **[MAT_ADD.c](./Week-10/MAT_ADD.c)** - Program to perform addition of two matrices.
+
 * **Experiment 2:** **[MAT_MUL.c](./Week-10/MAT_MUL.c)** - Program to perform multiplication of two matrices.
+
 * **Experiment 3:** **[MAT_TRA.c](./Week-10/MAT_TRA.c)** - Program using a C function to find the transpose of a matrix.
+
 * **Experiment 4:** **[BUBBLE_SORT.c](./Week-10/BUBBLE_SORT.c)** - Program to sort array elements using bubble sort.
+
+### [Week-11](./Week-11)
+
+
+* **Experiment 1:** **[SWAP_CALLBY.c](./Week-11/SWAP_CALLBY.c)** - Program to swap two numbers using call by reference.
+
+* **Experiment 2:** **[DANGLING_POINTER.c](./Week-11/DANGLING_POINTER.c)** - Program to demonstrate the dangling pointer problem in C.
+
+* **Experiment 3:** **[STRCPY_PTR.c](./Week-11/STRCPY_PTR.c)** - Program to copy one string into another using pointers.
+
+* **Experiment 4:** **[LOWUP_PTR.c](./Week-11/LOWUP_PTR.c)** - Program to find the number of lowercase, uppercase, digits, and other characters using pointers.
+
+### [Week-12](./Week-12)
+
+
+* **Experiment 1:** **[strlen_ope.c](./Week-12/strlen_ope.c)** - Program to find the length of a string without using a built-in function.
+
+* **Experiment 2:** **[strcpy_ope.c](./Week-12/strcpy_ope.c)** - Program to copy one string into another using standard string handling functions.
+
+* **Experiment 3:** **[strcat_ope.c](./Week-12/strcat_ope.c)** - Program to concatenate two strings using standard string handling functions.
+
+* **Experiment 4:** **[strcmp_ope.c](./Week-12/strcmp_ope.c)** - Program to compare two strings using standard string handling functions.
+
+* **Experiment 5:** **[str_concat.c](./Week-12/str_concat.c)** - Program to concatenate two strings without built-in functions.
+
+
+* **Experiment 6:** **[str_rev.c](./Week-12/str_rev.c)** - Program to reverse a string using built-in and without built-in string functions.
+
+### [Week-13](./Week-13)
+
+
+* **Experiment 1:** **[SUM1DARR_MALL.c](./Week-13/SUM1DARR_MALL.c)** - Program to find the sum of a 1D array using `malloc()`.
+
+* **Experiment 2:** **[STDDATA_CALLOC.c](./Week-13/STDDATA_CALLOC.c)** - Program to enter `n` students' data using `calloc()` and display the failed students list.
+
+* **Experiment 3:** **[STDDATA_MARKS.c](./Week-13/STDDATA_MARKS.c)** - Program to read student name and marks from the command line and display details along with the total.
+
+* **Experiment 4:** **[realloc_prgm.c](./Week-13/realloc_prgm.c)** - Program to implement `realloc()`.
+* 
   
   
