@@ -1,4 +1,4 @@
-/* Print the last n characters of a file in reverse order */
+
 #include <stdio.h>
 
 int main()
@@ -9,36 +9,70 @@ int main()
     int ch;
 
     printf("Enter file name: ");
-    scanf("%s", filename);
+
+    if (scanf("%49s", filename) != 1)
+        return 1;
 
     printf("Enter number of characters (n) from the end: ");
-    scanf("%d", &n);
 
-    fp = fopen(filename, "r");
+    if (scanf("%d", &n) != 1 || n < 0)
+    {
+        printf("Invalid number of characters!\n");
+        return 1;
+    }
+
+    fp = fopen(filename, "rb");
+
     if (fp == NULL)
     {
         printf("Error opening file!\n");
         return 1;
     }
 
-    // Move file pointer to the end to find total file length
-    fseek(fp, 0, SEEK_END);
+    if (fseek(fp, 0, SEEK_END) != 0)
+    {
+        printf("File positioning error!\n");
+        fclose(fp);
+        return 1;
+    }
+
     length = ftell(fp);
 
-    if (n > length)
+    if (length < 0)
     {
-        n = length;
+        printf("Unable to determine file length!\n");
+        fclose(fp);
+        return 1;
     }
+
+    if (n > length)
+        n = length;
 
     printf("Last %d characters in reverse order:\n", n);
+
     for (i = 1; i <= n; i++)
     {
-        fseek(fp, -i, SEEK_END);
+        if (fseek(fp, -i, SEEK_END) != 0)
+        {
+            printf("\nFile positioning error!\n");
+            fclose(fp);
+            return 1;
+        }
+
         ch = fgetc(fp);
+
+        if (ch == EOF)
+        {
+            printf("\nFile reading error!\n");
+            fclose(fp);
+            return 1;
+        }
+
         putchar(ch);
     }
-    printf("\n");
 
+    printf("\n");
     fclose(fp);
+
     return 0;
 }
