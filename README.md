@@ -33,7 +33,13 @@ This repository contains C programming solutions for weekly lab experiments. The
 
 * [Week-13](./Week-13) - Dynamic Memory Allocation and Command-Line Arguments
 
-* 
+*  [Week-14](./Week-14) - Structures and Unions
+
+* [Week-15](./Week-15) - File Handling
+
+* [Mini-projects](./Mini-projects) - Mini Projects in C
+
+  
 
   
 
@@ -178,6 +184,43 @@ This repository contains C programming solutions for weekly lab experiments. The
 * **Experiment 3:** **[STDDATA_MARKS.c](./Week-13/STDDATA_MARKS.c)** - Program to read student name and marks from the command line and display details along with the total.
 
 * **Experiment 4:** **[realloc_prgm.c](./Week-13/realloc_prgm.c)** - Program to implement `realloc()`.
-* 
+  
+  ### [Week-14](./Week-14)
+
+
+* **Experiment 1:** **[STUMAR_STRS.c](./Week-14/STUMAR_STRS.c)** - Program to find the total and average of `n` students' marks of 5 subjects using structures.
+
+* **Experiment 2:** **[CPYVAR_STR.c](./Week-14/CPYVAR_STR.c)** - Program to copy one structure variable to another structure of the same type.
+
+* **Experiment 3:** **[BOOKDET_STRS.c](./Week-14/BOOKDET_STRS.c)** - Program to define a structure `Book` with Book ID, Title, Author, and Price and display the details.
+
+* **Experiment 4:** **[UNION_DEC.c](./Week-14/UNION_DEC.c)** - Program to declare a union containing an integer, a character, and a float and observe the output.
+
+### [Week-15](./Week-15)
+
+
+* **Experiment 1:** **[FILETEXT_R&W.c](./Week-15/FILETEXT_R&W.c)** - Program to write and read text into a file.
+
+* **Experiment 2:** **[FILENUM_R&W.c](./Week-15/FILENUM_R&W.c)** - Program to write and read numbers into a file.
+
+* **Experiment 3:** **[FILECON_CPY.c](./Week-15/FILECON_CPY.c)** - Program to copy the contents of one file to another file.
+
+* **Experiment 4:** **[FILES_MERGE.c](./Week-15/FILES_MERGE.c)** - Program to merge two files into a third file.
+
+* **Experiment 5:** **[COUNT_NOOF.c](./Week-15/COUNT_NOOF.c)** - Program to count the number of characters, words, and lines in a file.
+
+* **Experiment 6:** **[FILE_REVERSE.c](./Week-15/FILE_REVERSE.c)** - Program to print the last `n` characters of a file in reverse order.
+
+
+### [Mini-projects](./Mini-projects)
+
+
+* **Project 1:** **[AGEPRINT_USINGDATE.c](./Mini-projects/AGEPRINT_USINGDATE.c)** - Program to calculate and print age using date of birth and current date.
+
+* **Project 2:** **[DYNAMICMEMORY_CBOOK.c](./Mini-projects/DYNAMICMEMORY_CBOOK.c)** - Contact book application implemented using dynamic memory allocation.
+
+* **Project 3:** **[STUREC_MNGMTSYSTEM.c](./Mini-projects/STUREC_MNGMTSYSTEM.c)** - Student record management system in C.
+
+* **Project 4:** **[TIC_TAC_TOEGAME.c](./Mini-projects/TIC_TAC_TOEGAME.c)** - Interactive two-player Tic-Tac-Toe game in C.
   
   
