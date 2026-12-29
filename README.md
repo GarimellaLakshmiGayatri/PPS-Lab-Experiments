@@ -37,7 +37,7 @@ This repository contains C programming solutions for weekly lab experiments. The
 
 * [Week-15](./Week-15) - File Handling
 
-* [Mini-projects](./Mini-projects) - Mini Projects in C
+* [Micro projects](./Micro projects) - Micro Projects in C
 
   
 
@@ -212,15 +212,15 @@ This repository contains C programming solutions for weekly lab experiments. The
 * **Experiment 6:** **[FILE_REVERSE.c](./Week-15/FILE_REVERSE.c)** - Program to print the last `n` characters of a file in reverse order.
 
 
-### [Mini-projects](./Mini-projects)
+### [Mini-projects](./Micro projects)
 
 
-* **Project 1:** **[AGEPRINT_USINGDATE.c](./Mini-projects/AGEPRINT_USINGDATE.c)** - Program to calculate and print age using date of birth and current date.
+* **Project 1:** **[AGEPRINT_USINGDATE.c](./Micro projects/AGEPRINT_USINGDATE.c)** - Program to calculate and print age using date of birth and current date.
 
-* **Project 2:** **[DYNAMICMEMORY_CBOOK.c](./Mini-projects/DYNAMICMEMORY_CBOOK.c)** - Contact book application implemented using dynamic memory allocation.
+* **Project 2:** **[DYNAMICMEMORY_CBOOK.c](./Micro projects/DYNAMICMEMORY_CBOOK.c)** - Contact book application implemented using dynamic memory allocation.
 
-* **Project 3:** **[STUREC_MNGMTSYSTEM.c](./Mini-projects/STUREC_MNGMTSYSTEM.c)** - Student record management system in C.
+* **Project 3:** **[STUREC_MNGMTSYSTEM.c](./Micro projects/STUREC_MNGMTSYSTEM.c)** - Student record management system in C.
 
-* **Project 4:** **[TIC_TAC_TOEGAME.c](./Mini-projects/TIC_TAC_TOEGAME.c)** - Interactive two-player Tic-Tac-Toe game in C.
+* **Project 4:** **[TIC_TAC_TOEGAME.c](./Micro projects/TIC_TAC_TOEGAME.c)** - Interactive two-player Tic-Tac-Toe game in C.
   
   
