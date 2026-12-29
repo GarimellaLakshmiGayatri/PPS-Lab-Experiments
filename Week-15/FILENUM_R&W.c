@@ -1,4 +1,4 @@
-/* Write and read numbers into a file */
+
 #include <stdio.h>
 
 int main()
@@ -6,8 +6,8 @@ int main()
     FILE *fp;
     int n, i, num;
 
-    // Writing numbers to file
     fp = fopen("numbers.txt", "w");
+
     if (fp == NULL)
     {
         printf("Error opening file!\n");
@@ -15,18 +15,37 @@ int main()
     }
 
     printf("Enter how many integers to write: ");
-    scanf("%d", &n);
+
+    if (scanf("%d", &n) != 1 || n < 1)
+    {
+        printf("Invalid number!\n");
+        fclose(fp);
+        return 1;
+    }
 
     printf("Enter %d integers:\n", n);
+
     for (i = 0; i < n; i++)
     {
-        scanf("%d", &num);
-        fprintf(fp, "%d\n", num);
+        if (scanf("%d", &num) != 1)
+        {
+            printf("Invalid input!\n");
+            fclose(fp);
+            return 1;
+        }
+
+        if (fprintf(fp, "%d\n", num) < 0)
+        {
+            printf("Error writing to file!\n");
+            fclose(fp);
+            return 1;
+        }
     }
+
     fclose(fp);
 
-    // Reading numbers from file
     fp = fopen("numbers.txt", "r");
+
     if (fp == NULL)
     {
         printf("Error opening file for reading!\n");
@@ -34,10 +53,13 @@ int main()
     }
 
     printf("\nNumbers read from file:\n");
-    while (fscanf(fp, "%d", &num) != EOF)
-    {
+
+    while (fscanf(fp, "%d", &num) == 1)
         printf("%d ", num);
-    }
+
+    if (ferror(fp))
+        printf("\nError reading file!\n");
+
     printf("\n");
     fclose(fp);
 
