@@ -1,23 +1,34 @@
-/* Demonstrate dangling pointer problem using a C program */
+
+/* Demonstrate Dangling Pointer */
 #include <stdio.h>
 #include <stdlib.h>
 
 int main()
 {
-    int *ptr = (int *)malloc(sizeof(int));
+    int *ptr;
+
+    ptr = (int *)malloc(sizeof(int));
+
+    if (ptr == NULL)
+    {
+        printf("Memory allocation failed");
+        return 1;
+    }
+
     *ptr = 42;
 
     printf("Value before free: %d\n", *ptr);
-    printf("Address stored in ptr before free: %p\n", (void *)ptr);
+    printf("Address before free: %p\n", (void *)ptr);
 
-    // Freeing the allocated memory makes ptr a dangling pointer
     free(ptr);
 
-    printf("Memory has been freed. ptr is now a dangling pointer!\n");
+    printf("Memory has been freed.\n");
 
-    // Good practice: set pointer to NULL to avoid dangling pointer issues
+    /* Avoid using the dangling pointer */
     ptr = NULL;
-    printf("Address stored in ptr after setting to NULL: %p\n", (void *)ptr);
+
+    printf("Pointer after setting to NULL: %p\n",
+           (void *)ptr);
 
     return 0;
 }
