@@ -1,4 +1,5 @@
-/* Declare a union containing an integer, a character, and a float and observe the output */
+
+/* Demonstrate Union Declaration */
 #include <stdio.h>
 
 union Data
@@ -13,18 +14,36 @@ int main()
     union Data d;
 
     printf("Enter an integer: ");
-    scanf("%d", &d.i);
-    printf("Union integer value: %d\n\n", d.i);
 
-    printf("Enter a character: ");
-    scanf(" %c", &d.c);
-    printf("Union character value: %c\n", d.c);
-    printf("Integer value now (corrupted): %d\n\n", d.i);
+    if (scanf("%d", &d.i) != 1)
+    {
+        printf("Invalid input");
+        return 1;
+    }
 
-    printf("Enter a float: ");
-    scanf("%f", &d.f);
-    printf("Union float value: %.2f\n", d.f);
-    printf("Character value now (corrupted): %c\n", d.c);
+    printf("Integer value = %d\n", d.i);
+
+    printf("\nEnter a character: ");
+
+    if (scanf(" %c", &d.c) != 1)
+    {
+        printf("Invalid input");
+        return 1;
+    }
+
+    printf("Character value = %c\n", d.c);
+
+    printf("\nEnter a float: ");
+
+    if (scanf("%f", &d.f) != 1)
+    {
+        printf("Invalid input");
+        return 1;
+    }
+
+    printf("Float value = %.2f\n", d.f);
+
+    printf("\nSize of union = %zu bytes", sizeof(d));
 
     return 0;
 }
