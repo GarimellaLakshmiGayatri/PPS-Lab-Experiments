@@ -1,11 +1,12 @@
 
+/* Copy the contents of one file to another file */
 #include <stdio.h>
 
 int main()
 {
     FILE *src, *dest;
     char sourceFile[50], destFile[50];
-    int ch;
+    int ch, error = 0;
 
     printf("Enter source file name: ");
     if (scanf("%49s", sourceFile) != 1)
@@ -36,23 +37,24 @@ int main()
     {
         if (fputc(ch, dest) == EOF)
         {
-            printf("Error copying file!\n");
-            fclose(src);
-            fclose(dest);
-            return 1;
+            error = 1;
+            break;
         }
     }
 
-    if (ferror(src) || fclose(dest) != 0)
-    {
-        printf("File operation error!\n");
-        fclose(src);
-        return 1;
-    }
+    if (ferror(src))
+        error = 1;
 
-    fclose(src);
+    if (fclose(src) != 0)
+        error = 1;
 
-    printf("File copied successfully!\n");
+    if (fclose(dest) != 0)
+        error = 1;
 
-    return 0;
+    if (error)
+        printf("Error while copying file!\n");
+    else
+        printf("File copied successfully!\n");
+
+    return error;
 }
