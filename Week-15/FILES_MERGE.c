@@ -1,5 +1,7 @@
 
+/* Merge two files into a third file */
 #include <stdio.h>
+#include <string.h>
 
 int main()
 {
@@ -19,7 +21,16 @@ int main()
     if (scanf("%49s", file3) != 1)
         return 1;
 
+    if (strcmp(file1, file2) == 0 ||
+        strcmp(file1, file3) == 0 ||
+        strcmp(file2, file3) == 0)
+    {
+        printf("All file names must be different!\n");
+        return 1;
+    }
+
     fp1 = fopen(file1, "r");
+
     if (fp1 == NULL)
     {
         printf("Cannot open first file!\n");
@@ -27,6 +38,7 @@ int main()
     }
 
     fp2 = fopen(file2, "r");
+
     if (fp2 == NULL)
     {
         printf("Cannot open second file!\n");
@@ -35,6 +47,7 @@ int main()
     }
 
     fp3 = fopen(file3, "w");
+
     if (fp3 == NULL)
     {
         printf("Cannot open output file!\n");
