@@ -1,4 +1,4 @@
-/* Copy the contents of one file to another file */
+
 #include <stdio.h>
 
 int main()
@@ -8,12 +8,15 @@ int main()
     int ch;
 
     printf("Enter source file name: ");
-    scanf("%s", sourceFile);
+    if (scanf("%49s", sourceFile) != 1)
+        return 1;
 
     printf("Enter destination file name: ");
-    scanf("%s", destFile);
+    if (scanf("%49s", destFile) != 1)
+        return 1;
 
     src = fopen(sourceFile, "r");
+
     if (src == NULL)
     {
         printf("Cannot open source file!\n");
@@ -21,6 +24,7 @@ int main()
     }
 
     dest = fopen(destFile, "w");
+
     if (dest == NULL)
     {
         printf("Cannot open destination file!\n");
@@ -30,13 +34,25 @@ int main()
 
     while ((ch = fgetc(src)) != EOF)
     {
-        fputc(ch, dest);
+        if (fputc(ch, dest) == EOF)
+        {
+            printf("Error copying file!\n");
+            fclose(src);
+            fclose(dest);
+            return 1;
+        }
     }
 
-    printf("File copied successfully!\n");
+    if (ferror(src) || fclose(dest) != 0)
+    {
+        printf("File operation error!\n");
+        fclose(src);
+        return 1;
+    }
 
     fclose(src);
-    fclose(dest);
+
+    printf("File copied successfully!\n");
 
     return 0;
 }
