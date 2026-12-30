@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 
 #define FNAME "students.dat"
@@ -17,6 +16,7 @@ int rollExists(int roll)
     struct student temp;
 
     fp = fopen(FNAME, "rb");
+
     if (fp == NULL)
         return 0;
 
@@ -39,8 +39,7 @@ void addStudent()
     struct student s;
 
     printf("Enter roll number: ");
-    if (scanf("%d", &s.roll) != 1)
-        return;
+    scanf("%d", &s.roll);
 
     if (rollExists(s.roll))
     {
@@ -49,18 +48,19 @@ void addStudent()
     }
 
     printf("Enter name: ");
-    if (scanf(" %29[^\n]", s.name) != 1)
-        return;
+    scanf(" %29[^\n]", s.name);
 
     printf("Enter marks: ");
-    if (scanf("%f", &s.marks) != 1 ||
-        s.marks < 0 || s.marks > 100)
+    scanf("%f", &s.marks);
+
+    if (s.marks < 0 || s.marks > 100)
     {
         printf("Invalid marks!\n");
         return;
     }
 
     fp = fopen(FNAME, "ab");
+
     if (fp == NULL)
     {
         printf("File opening error!\n");
@@ -82,6 +82,7 @@ void displayStudents()
     int found = 0;
 
     fp = fopen(FNAME, "rb");
+
     if (fp == NULL)
     {
         printf("No records found!\n");
@@ -109,10 +110,10 @@ void searchStudent()
     int roll, found = 0;
 
     printf("Enter roll number to search: ");
-    if (scanf("%d", &roll) != 1)
-        return;
+    scanf("%d", &roll);
 
     fp = fopen(FNAME, "rb");
+
     if (fp == NULL)
     {
         printf("File not found!\n");
@@ -144,10 +145,10 @@ void updateStudent()
     int roll, found = 0;
 
     printf("Enter roll number to update: ");
-    if (scanf("%d", &roll) != 1)
-        return;
+    scanf("%d", &roll);
 
     fp = fopen(FNAME, "rb+");
+
     if (fp == NULL)
     {
         printf("File not found!\n");
@@ -159,12 +160,12 @@ void updateStudent()
         if (s.roll == roll)
         {
             printf("Enter new name: ");
-            if (scanf(" %29[^\n]", s.name) != 1)
-                break;
+            scanf(" %29[^\n]", s.name);
 
             printf("Enter new marks: ");
-            if (scanf("%f", &s.marks) != 1 ||
-                s.marks < 0 || s.marks > 100)
+            scanf("%f", &s.marks);
+
+            if (s.marks < 0 || s.marks > 100)
             {
                 printf("Invalid marks!\n");
                 fclose(fp);
@@ -202,11 +203,7 @@ int main()
         printf("\n5. Exit");
         printf("\nEnter choice: ");
 
-        if (scanf("%d", &choice) != 1)
-        {
-            printf("Invalid input!\n");
-            return 1;
-        }
+        scanf("%d", &choice);
 
         switch (choice)
         {
