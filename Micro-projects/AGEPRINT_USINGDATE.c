@@ -1,4 +1,3 @@
-
 /* Calculate Age Using Current System Date */
 #include <stdio.h>
 #include <time.h>
@@ -8,6 +7,7 @@ int main()
     int d, m, y;
     int cd, cm, cy;
     int days, months, years;
+
     int month[] = {31,28,31,30,31,30,
                    31,31,30,31,30,31};
 
@@ -25,12 +25,7 @@ int main()
     cy = now->tm_year + 1900;
 
     printf("Enter date of birth (dd mm yyyy): ");
-
-    if (scanf("%d%d%d", &d, &m, &y) != 3)
-    {
-        printf("Invalid input");
-        return 1;
-    }
+    scanf("%d%d%d", &d, &m, &y);
 
     if (y <= 0 || m < 1 || m > 12)
     {
