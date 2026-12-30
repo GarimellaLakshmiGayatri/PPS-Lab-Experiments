@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 
 int main()
@@ -15,8 +14,9 @@ int main()
     }
 
     printf("Enter how many integers to write: ");
+    scanf("%d", &n);
 
-    if (scanf("%d", &n) != 1 || n < 1)
+    if (n < 1)
     {
         printf("Invalid number!\n");
         fclose(fp);
@@ -27,12 +27,7 @@ int main()
 
     for (i = 0; i < n; i++)
     {
-        if (scanf("%d", &num) != 1)
-        {
-            printf("Invalid input!\n");
-            fclose(fp);
-            return 1;
-        }
+        scanf("%d", &num);
 
         if (fprintf(fp, "%d\n", num) < 0)
         {
