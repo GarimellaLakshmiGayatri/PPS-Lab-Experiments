@@ -1,4 +1,3 @@
-
 /* Roots of a Quadratic Equation */
 #include <stdio.h>
 #include <math.h>
@@ -9,12 +8,7 @@ int main()
     float r1, r2, realPart, imagPart;
 
     printf("Enter coefficients a, b and c: ");
-
-    if (scanf("%f%f%f", &a, &b, &c) != 3)
-    {
-        printf("Invalid input");
-        return 1;
-    }
+    scanf("%f%f%f", &a, &b, &c);
 
     if (a == 0)
     {
