@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 
 struct Student
@@ -14,8 +13,9 @@ int main()
     int n, i, j;
 
     printf("Enter number of students: ");
+    scanf("%d", &n);
 
-    if (scanf("%d", &n) != 1 || n < 1 || n > 50)
+    if (n < 1 || n > 50)
     {
         printf("Invalid number of students!\n");
         return 1;
@@ -29,8 +29,9 @@ int main()
 
         for (j = 0; j < 5; j++)
         {
-            if (scanf("%d", &s[i].marks[j]) != 1 ||
-                s[i].marks[j] < 0 || s[i].marks[j] > 100)
+            scanf("%d", &s[i].marks[j]);
+
+            if (s[i].marks[j] < 0 || s[i].marks[j] > 100)
             {
                 printf("Invalid marks!\n");
                 return 1;
