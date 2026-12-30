@@ -1,4 +1,3 @@
-
 /* Two Player Tic-Tac-Toe Game */
 #include <stdio.h>
 
@@ -116,12 +115,7 @@ int main()
         mark = (turn % 2 == 0) ? 'X' : 'O';
 
         printf("\nPlayer %c, enter position (1-9): ", mark);
-
-        if (scanf("%d", &pos) != 1)
-        {
-            printf("Invalid input\n");
-            return 1;
-        }
+        scanf("%d", &pos);
 
         if (!makeMove(pos, mark))
         {
