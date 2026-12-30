@@ -14,7 +14,9 @@ int main()
     struct Book b;
 
     printf("Enter Book ID: ");
-    if (scanf("%d", &b.book_id) != 1 || b.book_id <= 0)
+    scanf("%d", &b.book_id);
+
+    if (b.book_id <= 0)
     {
         printf("Invalid Book ID!\n");
         return 1;
@@ -23,19 +25,17 @@ int main()
     getchar();
 
     printf("Enter Book Title: ");
-    if (fgets(b.title, sizeof(b.title), stdin) == NULL)
-        return 1;
-
+    fgets(b.title, sizeof(b.title), stdin);
     b.title[strcspn(b.title, "\n")] = '\0';
 
     printf("Enter Author Name: ");
-    if (fgets(b.author, sizeof(b.author), stdin) == NULL)
-        return 1;
-
+    fgets(b.author, sizeof(b.author), stdin);
     b.author[strcspn(b.author, "\n")] = '\0';
 
     printf("Enter Book Price: ");
-    if (scanf("%f", &b.price) != 1 || b.price < 0)
+    scanf("%f", &b.price);
+
+    if (b.price < 0)
     {
         printf("Invalid Book Price!\n");
         return 1;
