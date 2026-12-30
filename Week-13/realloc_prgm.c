@@ -1,4 +1,3 @@
-
 /* Implement realloc() in C */
 #include <stdio.h>
 #include <stdlib.h>
@@ -9,8 +8,9 @@ int main()
     int n1, n2, i;
 
     printf("Enter initial size of array: ");
+    scanf("%d", &n1);
 
-    if (scanf("%d", &n1) != 1 || n1 <= 0)
+    if (n1 <= 0)
     {
         printf("Invalid size");
         return 1;
@@ -28,17 +28,13 @@ int main()
 
     for (i = 0; i < n1; i++)
     {
-        if (scanf("%d", &ptr[i]) != 1)
-        {
-            printf("Invalid input");
-            free(ptr);
-            return 1;
-        }
+        scanf("%d", &ptr[i]);
     }
 
     printf("Enter new size of array: ");
+    scanf("%d", &n2);
 
-    if (scanf("%d", &n2) != 1 || n2 <= 0)
+    if (n2 <= 0)
     {
         printf("Invalid size");
         free(ptr);
@@ -62,12 +58,7 @@ int main()
 
         for (i = n1; i < n2; i++)
         {
-            if (scanf("%d", &ptr[i]) != 1)
-            {
-                printf("Invalid input");
-                free(ptr);
-                return 1;
-            }
+            scanf("%d", &ptr[i]);
         }
     }
 
