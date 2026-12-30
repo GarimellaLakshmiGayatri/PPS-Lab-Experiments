@@ -1,4 +1,3 @@
-
 /* Copy the contents of one file to another file */
 #include <stdio.h>
 
@@ -9,12 +8,10 @@ int main()
     int ch, error = 0;
 
     printf("Enter source file name: ");
-    if (scanf("%49s", sourceFile) != 1)
-        return 1;
+    scanf("%49s", sourceFile);
 
     printf("Enter destination file name: ");
-    if (scanf("%49s", destFile) != 1)
-        return 1;
+    scanf("%49s", destFile);
 
     src = fopen(sourceFile, "r");
 
