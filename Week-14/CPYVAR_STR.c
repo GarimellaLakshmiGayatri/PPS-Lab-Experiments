@@ -1,4 +1,3 @@
-
 /* Copy one structure variable to another structure of the same type */
 #include <stdio.h>
 
@@ -14,13 +13,8 @@ int main()
     struct Item item1, item2;
 
     printf("Enter Item ID, Quantity, and Price: ");
-
-    if (scanf("%d %d %d", &item1.id,
-              &item1.quantity, &item1.price) != 3)
-    {
-        printf("Invalid input!\n");
-        return 1;
-    }
+    scanf("%d %d %d", &item1.id,
+          &item1.quantity, &item1.price);
 
     item2 = item1;
 
