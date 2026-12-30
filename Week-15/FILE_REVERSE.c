@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 
 int main()
@@ -9,13 +8,12 @@ int main()
     int ch;
 
     printf("Enter file name: ");
-
-    if (scanf("%49s", filename) != 1)
-        return 1;
+    scanf("%49s", filename);
 
     printf("Enter number of characters (n) from the end: ");
+    scanf("%d", &n);
 
-    if (scanf("%d", &n) != 1 || n < 0)
+    if (n < 0)
     {
         printf("Invalid number of characters!\n");
         return 1;
