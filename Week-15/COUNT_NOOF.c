@@ -1,4 +1,3 @@
-
 /* Count Characters, Words and Lines in a File */
 #include <stdio.h>
 #include <ctype.h>
@@ -12,12 +11,7 @@ int main()
     long chars = 0, words = 0, lines = 0;
 
     printf("Enter file name: ");
-
-    if (scanf("%49s", filename) != 1)
-    {
-        printf("Invalid filename");
-        return 1;
-    }
+    scanf("%49s", filename);
 
     fp = fopen(filename, "r");
 
@@ -36,9 +30,7 @@ int main()
             lines++;
 
         if (isspace((unsigned char)ch))
-        {
             inWord = 0;
-        }
         else if (inWord == 0)
         {
             inWord = 1;
