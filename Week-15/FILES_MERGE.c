@@ -1,4 +1,3 @@
-
 /* Merge two files into a third file */
 #include <stdio.h>
 #include <string.h>
@@ -10,16 +9,13 @@ int main()
     int ch, error = 0;
 
     printf("Enter first file name: ");
-    if (scanf("%49s", file1) != 1)
-        return 1;
+    scanf("%49s", file1);
 
     printf("Enter second file name: ");
-    if (scanf("%49s", file2) != 1)
-        return 1;
+    scanf("%49s", file2);
 
     printf("Enter merged output file name: ");
-    if (scanf("%49s", file3) != 1)
-        return 1;
+    scanf("%49s", file3);
 
     if (strcmp(file1, file2) == 0 ||
         strcmp(file1, file3) == 0 ||
