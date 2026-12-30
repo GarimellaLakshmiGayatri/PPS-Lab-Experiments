@@ -1,4 +1,3 @@
-
 /* Maximum and Minimum of Four Numbers */
 #include <stdio.h>
 
@@ -7,12 +6,7 @@ int main()
     int a, b, c, d, max, min;
 
     printf("Enter four numbers: ");
-
-    if (scanf("%d%d%d%d", &a, &b, &c, &d) != 4)
-    {
-        printf("Invalid input");
-        return 1;
-    }
+    scanf("%d%d%d%d", &a, &b, &c, &d);
 
     max = min = a;
 
