@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 
 int main()
@@ -8,12 +7,7 @@ int main()
     int ch;
 
     printf("Enter file name: ");
-
-    if (scanf("%49s", filename) != 1)
-    {
-        printf("Invalid filename!\n");
-        return 1;
-    }
+    scanf("%49s", filename);
 
     getchar();
 
