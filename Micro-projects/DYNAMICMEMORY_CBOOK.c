@@ -1,4 +1,3 @@
-
 /* Contact Book Using Dynamic Memory */
 #include <stdio.h>
 #include <stdlib.h>
@@ -137,9 +136,7 @@ int main()
         printf("\n5. Exit");
 
         printf("\nEnter choice: ");
-
-        if (scanf("%d", &choice) != 1)
-            break;
+        scanf("%d", &choice);
 
         switch (choice)
         {
